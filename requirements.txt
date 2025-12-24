@@ -1,0 +1,4 @@
+PyQt5==5.15.10
+SQLAlchemy==2.0.23
+bcrypt==4.1.2
+pyinstaller==6.3.0
